@@ -1,0 +1,26 @@
+{
+  "name": "crimson-spin",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 1420 --strictPort --configLoader runner",
+    "build": "tsc --noEmit && vite build --configLoader runner",
+    "test": "node --test",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "android:apk": "tauri android build --apk"
+  },
+  "dependencies": {
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/lora": "^5.3.1",
+    "@tauri-apps/api": "^2.5.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0",
+    "@types/node": "^22.10.2",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.5"
+  }
+}
