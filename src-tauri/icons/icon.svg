@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="backdrop" cx="48%" cy="42%" r="80%">
+      <stop offset="0" stop-color="#4d0719"/>
+      <stop offset="1" stop-color="#17050a"/>
+    </radialGradient>
+    <radialGradient id="disc" cx="38%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#24232a"/>
+      <stop offset="0.68" stop-color="#101116"/>
+      <stop offset="1" stop-color="#07080b"/>
+    </radialGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ee3657"/>
+      <stop offset="0.55" stop-color="#b20d32"/>
+      <stop offset="1" stop-color="#66091f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#backdrop)"/>
+  <circle cx="512" cy="512" r="398" fill="#7a0c28" opacity="0.68"/>
+  <circle cx="512" cy="512" r="374" fill="url(#disc)" stroke="#a6193a" stroke-width="9"/>
+  <g fill="none" stroke="#6b2638" opacity="0.56">
+    <circle cx="512" cy="512" r="340" stroke-width="7"/>
+    <circle cx="512" cy="512" r="317" stroke-width="5"/>
+    <circle cx="512" cy="512" r="292" stroke-width="8"/>
+    <circle cx="512" cy="512" r="266" stroke-width="5"/>
+    <circle cx="512" cy="512" r="239" stroke-width="7"/>
+    <circle cx="512" cy="512" r="210" stroke-width="5"/>
+    <circle cx="512" cy="512" r="181" stroke-width="7"/>
+  </g>
+  <circle cx="512" cy="512" r="137" fill="url(#label)" stroke="#fa6b82" stroke-opacity="0.78" stroke-width="6"/>
+  <circle cx="512" cy="512" r="38" fill="#f5e7e9"/>
+  <circle cx="512" cy="512" r="14" fill="#611022"/>
+</svg>
